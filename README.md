@@ -6,9 +6,24 @@
   <a href="https://www.linkedin.com/in/zelalem-gizachew-28012a230/"><strong>LinkedIn</strong></a>
 </p>
 
-I’m **Zelalem Gizachew**, a **Software Engineer II at Safaricom Ethiopia**. I build payment APIs with Java and Spring Boot for our Fintech Digital Channels team.
+I’m **Zelalem Gizachew**, a **Software Engineer II** on the Fintech Digital Channels team at **Safaricom Ethiopia**. I build web and Android apps, design payment APIs, and run services on Kubernetes.
 
 I learned to code on an Android phone. When I couldn’t take it to school, I wrote code on paper. Now I build voice agents you can talk to in the languages I hear in Addis Ababa.
+
+## Tech stack
+
+| Area | Technologies I use |
+| :--- | :--- |
+| **Web** | TypeScript · JavaScript · React · Next.js · Vue.js · HTML · CSS |
+| **Mobile** | Android · Kotlin · Flutter · Dart · TDLib |
+| **Services** | Java · Spring Boot · WebFlux · Python · FastAPI · Django · Node.js · PHP |
+| **Voice & AI** | LiveKit · SIP · Google ADK · Ollama · Chroma |
+| **Databases** | PostgreSQL · MySQL · SQLite · Redis |
+| **Messaging** | Kafka · RabbitMQ |
+| **Identity** | Spring Security · OAuth 2.0 · Keycloak |
+| **DevOps** | Linux · Docker · Kubernetes · Jenkins · GitHub Actions |
+
+## Selected work
 
 ### <img src="./assets/voice.svg" width="30" height="30" align="absmiddle" alt=""> &nbsp; [AddisAI × LiveKit](https://github.com/ZelalemGizachew/agents/blob/95c0307fe92f66fd825c9b6a65db3a8c05b4d246/livekit-plugins/livekit-plugins-addisai/README.md)
 
@@ -57,7 +72,7 @@ The next change I’d make is to persist a transfer ID before the debit and give
 
 ---
 
-I’m open to **backend roles worldwide** and **open-source voice projects**. [Get in touch ↗](mailto:zelalemgizachew890@gmail.com)
+I’m open to **software engineering roles worldwide** and **open-source collaborations**. [Get in touch ↗](mailto:zelalemgizachew890@gmail.com)
 
 <img src="./assets/night-train.svg" width="100%" alt="An Addis Ababa night train with three carriages. Its 72 windows encode a greeting. The bytes are transcribed below.">
 
