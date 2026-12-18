@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 192" width="900" height="192" role="img">
+<title>TeleVault waits one hour. After a restart at minute 20, the upload queue still has 40 minutes to wait.</title>
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path fill="none" d="M32 0H0V32" stroke="#0e293e" stroke-width="1.5"/></pattern>
+ <linearGradient id="edge"><stop stop-color="#1c9fbf"/><stop offset=".55" stop-color="#09344f"/><stop offset="1" stop-color="#245969"/></linearGradient>
+ <radialGradient id="flash"><stop stop-color="#fff"/><stop offset=".15" stop-color="#8ef5ff"/><stop offset="1" stop-color="#27deff" stop-opacity="0"/></radialGradient>
+ <style>
+ @keyframes sweep {from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+ @keyframes glow {0%,100%{opacity:.45}50%{opacity:1}}
+ @keyframes sweepArc {to{transform:rotate(360deg)}}
+ @media (prefers-reduced-motion: no-preference) {
+   .pulse {animation:glow 3s ease-in-out infinite}
+   .move {animation:sweep 3.6s linear infinite}
+   .spin {animation:sweepArc 14s linear infinite}
+ }
+ </style>
+</defs>
+<path fill="#020c17" d="M18 0H900V174L882 192H0V18Z"/>
+<path fill="url(#grid)" d="M18 0H900V174L882 192H0V18Z" opacity=".64"/>
+<path stroke="url(#edge)" stroke-width="2" fill="none" d="M19 1H899V173L881 191H1V19Z"/>
+<path stroke-width="3" stroke="#69dbff" d="M1.5 49V19L19 1.5H94M898 143V173L881 190H805" fill="none"/>
+<path fill="#ff5956" d="M847 7h7l-6 10h-7zm12 0h7l-6 10h-7zm12 0h7l-6 10h-7z"/>
+<g font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold">
+<path d="M70 95H830" fill="none" stroke="#153343" stroke-width="22" />
+<path d="M70.0 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M82.7 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M95.3 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M108.0 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M120.7 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M133.3 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M146.0 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M158.7 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M171.3 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M184.0 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M196.7 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M209.3 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M222.0 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M234.7 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M247.3 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M260.0 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M272.7 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M285.3 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M298.0 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M310.7 95h9" fill="none" stroke="#63e6ff" stroke-width="16" opacity=".85"/>
+<path d="M323.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M336.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M348.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M361.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M374.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M386.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M399.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M412.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M424.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M437.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M450.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M462.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M475.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M488.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M500.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M513.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M526.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M538.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M551.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M564.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M576.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M589.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M602.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M614.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M627.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M640.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M652.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M665.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M678.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M690.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M703.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M716.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M728.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M741.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M754.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M766.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M779.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M792.0 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M804.7 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M817.3 95h9" fill="none" stroke="#ffd17e" stroke-width="16" opacity=".85"/>
+<path d="M70 66v58" fill="none" stroke="#63e6ff" stroke-width="3" />
+<circle cx="70" cy="95" r="10" fill="#072237" stroke="#63e6ff" stroke-width="4"/>
+<path d="M323.33 66v58" fill="none" stroke="#effbff" stroke-width="3" />
+<circle cx="323.33" cy="95" r="10" fill="#072237" stroke="#effbff" stroke-width="4"/>
+<path d="M830 66v58" fill="none" stroke="#63e6ff" stroke-width="3" />
+<circle cx="830" cy="95" r="10" fill="#072237" stroke="#63e6ff" stroke-width="4"/>
+<circle cx="323.33" cy="95" r="21" fill="url(#flash)" class="pulse"/>
+<text x="86" y="51" fill="#63e6ff" font-size="29" text-anchor="middle">WAIT</text>
+<text x="323" y="51" fill="#effbff" font-size="29" text-anchor="middle">RESTART</text>
+<text x="802" y="51" fill="#63e6ff" font-size="29" text-anchor="middle">RESUME</text>
+<text x="88" y="157" fill="#effbff" font-size="29" text-anchor="middle">0 min</text>
+<text x="323" y="157" fill="#effbff" font-size="29" text-anchor="middle">20 min</text>
+<text x="794" y="157" fill="#effbff" font-size="29" text-anchor="middle">60 min</text>
+<text x="569" y="157" fill="#ffd17e" font-size="28" text-anchor="middle">40 min left</text>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 192" width="900" height="192" role="img">
+<title>Both attempts share a provider clip ID. Output A drops partway through and output B completes.</title>
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path fill="none" d="M32 0H0V32" stroke="#0e293e" stroke-width="1.5"/></pattern>
+ <linearGradient id="edge"><stop stop-color="#1c9fbf"/><stop offset=".55" stop-color="#09344f"/><stop offset="1" stop-color="#245969"/></linearGradient>
+ <radialGradient id="flash"><stop stop-color="#fff"/><stop offset=".15" stop-color="#8ef5ff"/><stop offset="1" stop-color="#27deff" stop-opacity="0"/></radialGradient>
+ <style>
+ @keyframes sweep {from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+ @keyframes glow {0%,100%{opacity:.45}50%{opacity:1}}
+ @keyframes sweepArc {to{transform:rotate(360deg)}}
+ @media (prefers-reduced-motion: no-preference) {
+   .pulse {animation:glow 3s ease-in-out infinite}
+   .move {animation:sweep 3.6s linear infinite}
+   .spin {animation:sweepArc 14s linear infinite}
+ }
+ </style>
+</defs>
+<path fill="#020c17" d="M18 0H900V174L882 192H0V18Z"/>
+<path fill="url(#grid)" d="M18 0H900V174L882 192H0V18Z" opacity=".64"/>
+<path stroke="url(#edge)" stroke-width="2" fill="none" d="M19 1H899V173L881 191H1V19Z"/>
+<path stroke-width="3" stroke="#69dbff" d="M1.5 49V19L19 1.5H94M898 143V173L881 190H805" fill="none"/>
+<path fill="#ff5956" d="M847 7h7l-6 10h-7zm12 0h7l-6 10h-7zm12 0h7l-6 10h-7z"/>
+<g font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold">
+<text x="34" y="63" fill="#effbff" font-size="29" text-anchor="start">CLIP 01</text>
+<text x="197" y="63" fill="#ff625a" font-size="29" text-anchor="start">ID A</text>
+<path d="M171 34v38" fill="none" stroke="#24576b" stroke-width="2" />
+<path d="M302 53H702" fill="none" stroke="#294558" stroke-width="2" />
+<path d="M312 50v6M318 47v12M324 38v30M330 37v32M336 27v52M342 33v40M348 36v34M354 43v20M360 40v26M366 37v32M372 42v22M378 48v10M384 49v8M390 50v6M396 50v6M402 49v8M408 47v12M414 44v18M420 38v30M426 35v36M432 38v30M438 41v24M444 43v20M450 30v46M456 39v28M462 44v18M468 49v8M474 49v8M480 45v16M486 32v42M492 37v32" fill="none" stroke="#ff625a" stroke-width="3.7" stroke-linecap="round"/>
+<text x="726" y="63" fill="#ff625a" font-size="29" text-anchor="start">DROPPED</text>
+<text x="34" y="149" fill="#effbff" font-size="29" text-anchor="start">CLIP 01</text>
+<text x="197" y="149" fill="#63e6ff" font-size="29" text-anchor="start">ID B</text>
+<path d="M171 120v38" fill="none" stroke="#24576b" stroke-width="2" />
+<path d="M302 139H702" fill="none" stroke="#294558" stroke-width="2" />
+<path d="M312 136v6M318 133v12M324 124v30M330 123v32M336 113v52M342 119v40M348 122v34M354 129v20M360 126v26M366 123v32M372 128v22M378 134v10M384 135v8M390 136v6M396 136v6M402 135v8M408 133v12M414 130v18M420 124v30M426 121v36M432 124v30M438 127v24M444 129v20M450 116v46M456 125v28M462 130v18M468 135v8M474 135v8M480 131v16M486 118v42M492 123v32M498 119v40M504 112v54M510 119v40M516 128v22M522 131v16M528 132v14M534 134v10M540 135v8M546 136v6M552 136v6M558 136v6M564 134v10M570 132v14M576 128v22M582 128v22M588 115v48M594 125v28M600 118v42M606 123v32M612 124v30M618 132v14M624 130v18M630 135v8M636 134v10M642 129v20M648 116v46M654 116v46M660 118v42M666 114v50" fill="none" stroke="#63e6ff" stroke-width="3.7" stroke-linecap="round"/>
+<text x="726" y="149" fill="#63e6ff" font-size="29" text-anchor="start">READY</text>
+<path d="M34 96H866" fill="none" stroke="#163148" stroke-width="2" />
+<path d="M513 44l17 18m0-18-17 18" fill="none" stroke="#ff625a" stroke-width="4.5" class="pulse" stroke-linecap="round"/>
+<path d="M677 141l7 7 14-18" fill="none" stroke="#63e6ff" stroke-width="4" stroke-linecap="round"/>
+<path d="M318 139H661" fill="none" stroke="#effbff" stroke-width="5" pathLength="100" stroke-dasharray="6 94" class="move" stroke-linecap="round"/>
+</g>
+</svg>

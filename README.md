@@ -1,4 +1,4 @@
-<img src="./assets/addis.svg" width="100%" alt="Zelalem Gizachew, software engineer in Addis Ababa, Ethiopia. A signal arcs over a futuristic city at dusk.">
+<img src="./assets/core.svg" width="100%" alt="Zelalem Gizachew, software engineer in Addis Ababa, Ethiopia. A scan reveals a blue hologram inside a red mechanical iris.">
 
 <p align="center">
   <a href="https://zenonymous.lovable.app/"><strong>Portfolio</strong></a> ·
@@ -15,7 +15,9 @@ I learned to code on an Android phone. When I couldn’t take it to school, I wr
 I proposed [Python](https://github.com/livekit/agents/pull/6601) and [Node.js](https://github.com/livekit/agents-js/pull/2160) plugins for LiveKit Agents. They use AddisAI to recognize and synthesize speech in **Amharic, Afaan Oromo, and Tigrinya**.
 
 <details>
-<summary><strong>Why does one clip need two IDs?</strong></summary>
+<summary><code>TRACE 01</code> &nbsp; <strong>One clip, two attempts</strong></summary>
+
+<img src="./assets/retry.svg" width="100%" alt="A connection drops mid-clip on output A. A retry completes on output B using the same provider clip ID.">
 
 A connection can drop halfway through an audio clip. On retry, I reuse the AddisAI request ID so the provider can recognize the same clip. I give LiveKit a fresh ID so it can discard the partial audio from the first attempt.
 
@@ -28,9 +30,11 @@ A connection can drop halfway through an audio clip. On retry, I reuse the Addis
 I built this open-source Android app with Flutter and Kotlin. It backs up photos and videos to private Telegram channels you control. Its [encrypted vault](https://github.com/Shagiz-Technologies/televault/blob/main/docs/vault-container-v3.md) processes large files in chunks.
 
 <details>
-<summary><strong>Does a rate limit survive a restart?</strong></summary>
+<summary><code>TRACE 02</code> &nbsp; <strong>Restart during a rate limit</strong></summary>
 
-If Telegram says to wait an hour, TeleVault stores the resume time in SQLite for that account. If you restart the app 20 minutes later, the upload queue waits another 40 minutes.
+<img src="./assets/restart.svg" width="100%" alt="A 60-minute wait survives a restart at minute 20, leaving 40 minutes to wait.">
+
+When Telegram imposes a rate limit, TeleVault stores the resume time in SQLite for that account. Restart the app 20 minutes into an hour-long wait and the queue still has 40 minutes to go.
 
 [Read the restart test](https://github.com/Shagiz-Technologies/televault/blob/c92c7cb4829411ca1beb066aad2545bad8cac595/test/telegram_reliability_service_test.dart#L60-L73) · [How uploads recover](https://github.com/Shagiz-Technologies/televault/blob/main/docs/telegram-reliability.md)
 
@@ -41,9 +45,11 @@ If Telegram says to wait an hour, TeleVault stores the resume time in SQLite for
 In this Spring Boot project, the wallet and transaction services each own a PostgreSQL database. RabbitMQ carries transaction events to a separate notification service.
 
 <details>
-<summary><strong>What if the credit times out?</strong></summary>
+<summary><code>TRACE 03</code> &nbsp; <strong>Did the credit go through?</strong></summary>
 
-The debit succeeded, but the wallet service never confirmed the credit. My [transfer method](https://github.com/ZelalemGizachew/financial-application/blob/47309c20ac91514c525395f6236ae8b9ac2eeccf/transaction/src/main/java/com/zelalem/transaction/service/TransactionService.java#L28-L55) shows the limit of a local `@Transactional` boundary. It can’t roll back a remote wallet update.
+<img src="./assets/credit.svg" width="100%" alt="The transfer service receives the debit confirmation, but the credit response never arrives.">
+
+Suppose the debit succeeds and the credit request times out. My [transfer method](https://github.com/ZelalemGizachew/financial-application/blob/47309c20ac91514c525395f6236ae8b9ac2eeccf/transaction/src/main/java/com/zelalem/transaction/service/TransactionService.java#L28-L55) shows the limit of a local `@Transactional` boundary. It can’t roll back a remote wallet update.
 
 The next change I’d make is to persist a transfer ID before the debit and give each leg its own idempotency key. On timeout, I’d check the credit by key before deciding whether to retry.
 
@@ -56,7 +62,7 @@ I’m open to **backend roles worldwide** and **open-source voice projects**. [G
 <img src="./assets/night-train.svg" width="100%" alt="An Addis Ababa night train with three carriages. Its 72 windows encode a greeting. The bytes are transcribed below.">
 
 <details>
-<summary><strong>Decode the train</strong> · 72 windows · 9 bytes</summary>
+<summary><code>DECODE</code> &nbsp; <strong>72 windows · 9 bytes</strong></summary>
 
 Read the windows from left to right. Lit means `1` and dark means `0`. Group them into bytes of eight bits. Each carriage spells one UTF-8 character.
 
